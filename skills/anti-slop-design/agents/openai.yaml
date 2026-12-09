@@ -1,0 +1,4 @@
+interface:
+  display_name: "Anti-slop design"
+  short_description: "Ground websites and app UI in the brand"
+  default_prompt: "Use $anti-slop-design to design, improve, or review this page, screen, or component."
