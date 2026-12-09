@@ -1,4 +1,4 @@
 interface:
   display_name: "Website redesign"
-  short_description: "Audit, research, and redesign an existing site"
-  default_prompt: "Use $website-redesign on [site URL]. Start with the homepage."
+  short_description: "Full redesign of an existing site or page"
+  default_prompt: "Use $website-redesign for a full redesign of the existing homepage at [site URL]."

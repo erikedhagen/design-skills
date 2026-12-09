@@ -1,11 +1,11 @@
 ---
 name: anti-slop-design
-description: Design, build, redesign, restyle, or review websites and app interfaces. Use for homepages, landing pages, dashboards, screens, UI components, and requests to polish a frontend or remove a generic AI look. Ground the visuals and interface copy in what makes the brand or product distinct.
+description: Use by default when designing, building, editing, or reviewing the visible UI or interface copy of a website or app. Applies to new work, redesigns, and small changes to a single section, component, or text label. Grounds design and copy in the brand or product.
 ---
 
 # Anti-slop design
 
-Make the page recognizable through its content and design choices, even with its logo covered. Scale the workflow to the task. For a copy-only review, work from the source language and facts and apply the copy checks.
+Apply the relevant checks whenever the task touches the interface, even if the request is a small polish pass or only changes copy. Make the page recognizable through its content and design choices, even with its logo covered. For a copy-only task, work from the source language and facts and apply the copy checks.
 
 ## Start with the page's job
 

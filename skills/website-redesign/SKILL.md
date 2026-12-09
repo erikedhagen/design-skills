@@ -1,11 +1,13 @@
 ---
 name: website-redesign
-description: Run the full redesign process for an existing website, starting with its homepage unless another page is specified. Audit the brand and live page, gather Visuelle, Mobbin, and Design Reviewed references, refine the brand platform, research best practices for the page, and deliver a tested redesign preview. Use for end-to-end website redesigns.
+description: Use only when the user asks for a full redesign of an existing website or an entire existing page. Runs the complete workflow from brand audit and reference research to a tested redesign preview.
 ---
 
 # Website redesign
 
-Start from an existing site or design and the page the user wants redesigned. Default to the homepage. Load $anti-slop-design from the available skills or the [sibling skill](../anti-slop-design/SKILL.md) when accessible. Use this workflow for the project and apply that skill's checks without repeating the audit or reference search.
+Run this workflow for a whole-site or whole-page redesign, or when the user explicitly invokes $website-redesign. Use $anti-slop-design for new sites, feedback, or scoped changes such as a hero, navigation, typography, or interface copy.
+
+Start from the existing site or design. Default to the homepage when the user asks to redesign the site as a whole. Load $anti-slop-design from the available skills or the [sibling skill](../anti-slop-design/SKILL.md) when accessible. Apply its checks without repeating the audit or reference search.
 
 ## 1. Find the brand's essence
 
