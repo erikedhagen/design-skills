@@ -1,0 +1,14 @@
+{
+  "name": "erik-skills",
+  "description": "Reusable skills for Claude, starting with web and UI design.",
+  "owner": {
+    "name": "Erik"
+  },
+  "plugins": [
+    {
+      "name": "design-skills",
+      "source": "./",
+      "description": "Website redesign and everyday UI design skills."
+    }
+  ]
+}
