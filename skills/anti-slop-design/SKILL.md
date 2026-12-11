@@ -22,7 +22,16 @@ For a new page or a full redesign, sketch two structurally different ways to arr
 
 ## Write for this business
 
-Write from questions visitors need answered. Use the business's language, verified details, natural phrasing, and direct labels. Read the draft aloud. Cut repeated claims and generic promises, and replace useful claims with specifics. A line about one contact person through final inspection tells a homeowner what to expect. Reuse an existing line when it already does that job.
+Write from questions visitors need answered. Use the business's language, verified details, natural phrasing, and direct labels. Cut repeated claims and generic promises, and replace useful claims with specifics. A line about one contact person through final inspection tells a homeowner what to expect. Reuse an existing line when it already does that job.
+
+## Check the finished copy
+
+Read the final wording aloud in the audience's language, including the headline and supporting line together. Apply both checks again after edits.
+
+- **Cut manufactured contrasts.** Reject slogan patterns like “A, inte B”, “inte A utan B” and their equivalents in other languages, even across a dash, line break, or separate sentences. State the useful claim directly. Keep necessary factual limits, warnings, and verbatim quotations.
+- **Restore the missing words.** Expand compressed phrases into complete sentences. Check that the verb fits each preposition and object, and that each pronoun has a clear referent. If a phrase only works in translation or needs an explanation, rewrite it in everyday language and read it again.
+
+In Swedish, “planera skolgården med eleverna” describes collaboration. Expanding a forced ending to “planera skolgården om eleverna” exposes the broken phrasing. If the brief confirms participation, write “Eleverna var med och planerade skolgården.” Keep their role within the facts supplied.
 
 ## Review the result
 

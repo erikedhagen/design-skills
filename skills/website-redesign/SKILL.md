@@ -35,7 +35,9 @@ For a hero led by imagery, use the sketches to try different ideas as well as la
 
 Review the composition and the idea separately. Check whether the image has a clear focal point and whether it expresses something specific about the customer's work. When feedback approves one and questions the other, carry the approved decisions into the next pass.
 
-Write a headline with character grounded in the brand's work, and let supporting copy answer practical questions. Cover the logo and check whether a competitor could use the whole design as-is. Revisit interchangeable copy or visuals. Compare against the original and confirm that important media, content, and actions survived or have an intentional replacement. Inspect the render at desktop and phone widths, exercise the main action and any preserved media where the format allows, and report verification limits.
+Write a headline with character grounded in the brand's work, and let supporting copy answer practical questions. Cover the logo and check whether a competitor could use the whole design as-is. Revisit interchangeable copy or visuals. Run the [final copy checks](../anti-slop-design/SKILL.md#check-the-finished-copy) on the wording visitors will see, including the last line of the hero.
+
+Compare against the original and confirm that important media, content, and actions survived or have an intentional replacement. Inspect the render at desktop and phone widths, exercise the main action and any preserved media where the format allows, and report verification limits.
 
 Hand over the preview, a before-and-after when feasible, and a short brief covering the audit, references, brand platform, and page research. In the handoff, explain the key decisions in a few lines, including what the hero says, how it looks, and why its lead asset earns the space.
 
